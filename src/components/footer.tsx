@@ -1,5 +1,6 @@
-const WHATSAPP_NUMBER = "6281234567890"; // [Ganti dengan nomor WA asli]
-const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo KDS Trans, saya ingin bertanya tentang sewa mobil.")}`;
+import { BUSINESS, getWhatsAppLink } from "@/config";
+
+const WHATSAPP_LINK = getWhatsAppLink();
 
 const FOOTER_LINKS = [
   { label: "Layanan", href: "#layanan" },
@@ -68,8 +69,7 @@ export default function Footer() {
             <div className="space-y-4 text-sm text-white/50">
               <div>
                 <div className="text-white/30 text-xs uppercase mb-1">Alamat</div>
-                {/* [Ganti dengan alamat asli] */}
-                <p>Jl. Raya Malang, Kec. Lowokwaru, Kota Malang, Jawa Timur</p>
+                <p>{BUSINESS.address}, {BUSINESS.district}, {BUSINESS.cityFull}</p>
               </div>
               <div>
                 <div className="text-white/30 text-xs uppercase mb-1">Jam Operasional</div>
@@ -77,8 +77,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-white/30 text-xs uppercase mb-1">WhatsApp</div>
-                {/* [Ganti dengan nomor asli] */}
-                <p>0812-3456-7890</p>
+                <p>{BUSINESS.whatsappDisplay}</p>
               </div>
             </div>
           </div>

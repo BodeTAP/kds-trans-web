@@ -1,8 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-
-const WHATSAPP_NUMBER = "6281234567890"; // [Ganti dengan nomor WA asli]
+import { BUSINESS } from "@/config";
 
 export default function LeadForm() {
   const [name, setName] = useState("");
@@ -29,7 +28,7 @@ export default function LeadForm() {
     const waMsg = encodeURIComponent(
       `Halo KDS Trans!\n\nNama: ${name}\nWhatsApp: ${phone}\nKebutuhan: ${message || "-"}\n\nSaya tertarik dengan layanan Anda.`
     );
-    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`;
+    const waUrl = `https://wa.me/${BUSINESS.whatsapp}?text=${waMsg}`;
 
     // Open WhatsApp
     window.open(waUrl, "_blank");
@@ -96,8 +95,7 @@ export default function LeadForm() {
                 </div>
                 <div>
                   <div className="text-sm text-white/50">WhatsApp</div>
-                  {/* [Ganti dengan nomor asli] */}
-                  <div className="font-semibold">0812-3456-7890</div>
+                  <div className="font-semibold">{BUSINESS.whatsappDisplay}</div>
                 </div>
               </div>
 

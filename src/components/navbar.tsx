@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { getWhatsAppLink } from "@/config";
 
-const WHATSAPP_NUMBER = "6281234567890"; // [Ganti dengan nomor WA asli]
-const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo KDS Trans, saya ingin bertanya tentang sewa mobil.")}`;
+const WHATSAPP_LINK = getWhatsAppLink();
 
 const NAV_ITEMS = [
   { label: "Layanan", href: "#layanan" },

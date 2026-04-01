@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "6281234567890";
+import { BUSINESS, getWhatsAppLink } from "@/config";
 
 const SERVICES = [
   {
@@ -6,7 +6,7 @@ const SERVICES = [
     description: "Avanza, Innova, Fortuner, Pajero — pilih sesuai kebutuhan. Tersedia dengan atau tanpa driver.",
     icon: "🚗",
     price: "Mulai Rp 350.000/hari",
-    features: ["Termasuk driver", "BBM ditanggung", "Antar-jemput gratis"],
+    features: ["Unit bersih", "Driver profesional", "AC dingin"],
   },
   {
     title: "Sewa Hiace & Elf",
@@ -19,14 +19,14 @@ const SERVICES = [
     title: "Paket Wisata Bromo",
     description: "Sunrise Bromo, Pasir Berbisik, Bukit Teletubbies — semua dalam satu paket lengkap.",
     icon: "🌄",
-    price: "Mulai Rp 600.000/orang",
+    price: "Mulai Rp 350.000/orang",
     features: ["Open trip & private", "Guide lokal", "Tiket masuk termasuk"],
   },
   {
     title: "City Tour Malang-Batu",
     description: "Jatim Park, Museum Angkut, Coban Rondo, Paralayang Batu — kami antar ke semua destinasi.",
     icon: "🏔️",
-    price: "Mulai Rp 450.000/hari",
+    price: "Mulai Rp 200.000/hari",
     features: ["Rute fleksibel", "Rekomendasi wisata", "Durasi 8-12 jam"],
   },
   {
@@ -92,7 +92,7 @@ export default function Services() {
                 ))}
               </ul>
               <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Halo KDS Trans, saya tertarik dengan layanan ${s.title}.`)}`}
+                href={getWhatsAppLink(`Halo KDS Trans, saya tertarik dengan layanan ${s.title}.`)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-accent font-semibold text-sm hover:text-accent-dark transition-colors group/link"
@@ -109,7 +109,7 @@ export default function Services() {
         {/* Bottom CTA */}
         <div className="text-center mt-14">
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Halo KDS Trans, saya ingin bertanya tentang layanan Anda.")}`}
+            href={getWhatsAppLink("Halo KDS Trans, saya ingin bertanya tentang layanan Anda.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-accent hover:bg-accent-dark text-white font-bold text-lg shadow-xl hover:shadow-2xl transition-all hover:-translate-y-1"

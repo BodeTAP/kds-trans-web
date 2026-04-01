@@ -1,3 +1,5 @@
+import { BUSINESS } from "@/config";
+
 export default function LocationSection() {
   return (
     <section className="py-20 lg:py-28 bg-white" id="lokasi">
@@ -43,11 +45,11 @@ export default function LocationSection() {
                 Alamat
               </h3>
               <p className="text-text-secondary text-sm leading-relaxed">
-                Jl. Kendalsari VIII No.9, Tulusrejo
+                {BUSINESS.address}
                 <br />
-                Kec. Lowokwaru
+                {BUSINESS.district}
                 <br />
-                Kota Malang, Jawa Timur
+                {BUSINESS.cityFull}
               </p>
             </div>
 
@@ -78,9 +80,8 @@ export default function LocationSection() {
                 Kontak
               </h3>
               <div className="space-y-2 text-sm text-text-secondary">
-                {/* [Ganti dengan nomor asli] */}
-                <p>WhatsApp: <span className="font-semibold">0812-3456-7890</span></p>
-                <p>Telepon: <span className="font-semibold">0812-3456-7890</span></p>
+                <p>WhatsApp: <span className="font-semibold">{BUSINESS.whatsappDisplay}</span></p>
+                <p>Telepon: <span className="font-semibold">{BUSINESS.whatsappDisplay}</span></p>
               </div>
             </div>
           </div>
